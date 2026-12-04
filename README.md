@@ -4,4 +4,4 @@ This simple HTML webpage is a tribute to the powerful words of motivation from S
 
 **I created this page as a way to share the energy and encouragement that his teachings bring to my journey.** I hope it inspires you as much as it has inspired me.
 
-You can check out the webpage here: [Motivational Poster Web Page](https://spiral-pixel.github.io/Motivational-Poster-Webpage/)
+You can check out the webpage here: [Motivational Poster Web Page](https://areezen.github.io/Motivational-Poster-Webpage/)
